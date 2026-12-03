@@ -1,0 +1,12 @@
+Scalar reference with two dipole paths, 0 to 60 degrees: minimum singular value 0.500000; analytic check 4.44e-16.
+Post-combiner spatial and spectral pixel mixing: direct error 0.012760; calibrated error 8.189e-16, inverse norm <= 3.3227.
+Grid 18 x 16 x 297 positive energies, 30.0886 to 89.8619 eV; two unknown complex components.
+Scan: 1024 samples every 20.0 as; period 20.48 fs; energy resolution 0.201937 eV; Nyquist 103.392 eV.
+Two delay biases: 0 and 17.23195 as; quadrature minimum singular value >= 0.541196; calibrated analyzer minimum singular value 0.775360.
+Field relative errors: delay camera 8.099e-15, simultaneous spectral ports 2.641e-16.
+100-nm spatial sampling: maximum admitted NA 0.29137, ||Ez||/||Et|| 0.01117; longitudinal relative error 1.884e-15.
+Relative error of even the optimal separable space x frequency fit to Ex: 0.512026.
+Poisson scale 50: expected detected photons 15158311, relative field RMS theoretical 0.64518, sampled 0.64636.
+Poisson scale 800: expected detected photons 242532969, relative field RMS theoretical 0.16129, sampled 0.16119.
+5 as rms Gaussian timing jitter: 90 eV visibility 0.79160.
+Rectangular 30–90 eV passband: analytic-envelope first zero at 68.928 as.

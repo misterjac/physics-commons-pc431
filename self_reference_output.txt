@@ -1,0 +1,9 @@
+144 active Jones samples, 216 spatial/polarization edges, 8 atomic energy edges
+Ideal four-step complex-product error 6.66e-16
+Synthetic Poisson scale 100000 counts per unit intensity; max measured fractional edge error 0.008535
+Tree phase RMSE 0.004219 rad; worst 0.012382 rad; max path bound 0.022951 rad
+Unobservable common spectral chirp: worst spatial change 3.38e-16, worst atomic change 2.944426
+Atomic single-edge complex MSE: simulated/exact 0.995342 (30000 independent repetitions)
+Two shears 1 and sqrt(2), Fourier index 12: linear phase discrepancy 0.184696, nonlinear discrepancy <= 0.147757, distance from affine phases >= 0.358678
+Two shears 1 and sqrt(2), Fourier index 70: linear phase discrepancy 0.031733, nonlinear discrepancy <= 0.025386, distance from affine phases >= 0.358678
+Two shears 1 and sqrt(2), Fourier index 408: linear phase discrepancy 0.005445, nonlinear discrepancy <= 0.004356, distance from affine phases >= 0.358678

@@ -1,0 +1,28 @@
+# Spatial Jones-phase contrast in a measured XUV beam
+
+The two polarization-resolved interference traces published by Kong et al. give a **173.1° change in the relative p/s fringe phase** between two adjacent spots of an XUV beam, modulo 360°. Across 81 variations of the digitization and local fringe fit, the change ranges from **159.4° to 203.8°**. This independently reproduces the spatial phase reversal identified by the authors. The observable is differential between two spots in one slit. It supplies experimental evidence for the spatial/polarization measurement step of the proposed reconstruction. [Kong et al., *Vectorizing the spatial structure of high-harmonic radiation from gas*, Fig. 4b](https://pmc.ncbi.nlm.nih.gov/articles/PMC6494894/) · [Original publisher figure](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-019-10014-5/MediaObjects/41467_2019_10014_Fig4_HTML.png)
+
+## Measurement and data reduction
+
+The spectrometer slit transmits two adjacent vertically separated segments. A separate HHG beam overlaps them. Its linear reference polarization is switched between p and s. Figure 4b plots both interference signals against vertical divergence in detector pixels. The two black boxes select the spots and the red guides indicate the spatial carrier. The paper labels Fig. 3 as the 25th harmonic; the caption of Fig. 4b does not independently label its harmonic order. The paper's data-availability statement offers supporting data on request. The input used here is the openly published measurement plot, and the archived numbers are our digitization. [Original methods and data availability](https://pmc.ncbi.nlm.nih.gov/articles/PMC6494894/)
+
+We digitized pure blue and green centre lines from the 1512×572 publisher PNG, taking the median trace row in each image column and leaving unsampled columns missing if occluded. The fits use the marked boxes at horizontal image columns 1142–1279 and 1292–1430. The abscissa calibrates 60 labelled detector pixels across 421 figure pixels. We sampled at that spacing to avoid counting the raster interpolation as additional detector readings. Seven red guides give a mean carrier period of 57.50 figure pixels, or **8.195 detector pixels**. Within each box and reference setting we fitted a quadratic envelope and an additive sinusoid $A\cos Kx+B\sin Kx$. The reported complex phase is $\arg(A-iB)$ for a common carrier origin. The vertical scale was taken from the published ordinate and is in arbitrary intensity units. [Executable extraction](verify_polarimetry_data.py) · [Archived trace coordinates and fit](polarimetry_data_output.txt)
+
+| Region | Reference | Fringe phase | Modulation amplitude | Residual RMS | Sampled positions |
+|---|---|---:|---:|---:|---:|
+| Left | p | +1.8° | 0.0606 | 0.0354 | 18 |
+| Left | s | −21.1° | 0.0442 | 0.0173 | 17 |
+| Right | p | +178.8° | 0.1013 | 0.0211 | 19 |
+| Right | s | −17.2° | 0.0551 | 0.0114 | 17 |
+
+Write $\psi_{j,b}$ for the fitted fringe phase for analyzer $j$ and spot $b$. The observable is
+
+$$\Delta=[\psi_{p,R}-\psi_{s,R}]-[\psi_{p,L}-\psi_{s,L}]\pmod {2\pi}.$$
+
+A common carrier phase and independent **constant** p and s reference phases cancel. Subject to the two reference settings having the same *spatial change* of reference phase between the two spots, this is the change in the beam's relative Jones phase (up to conjugation if the opposite spatial sideband is used). The two individual p-minus-s fringe phases are +22.9° and −164.0°. An unknown constant reference offset prevents interpreting these two numbers as absolute local polarization phases. An uncalibrated p/s change in reference wavefront between the spots would enter the measured double difference. The two modulation amplitudes also depend on the strengths of the two reference polarizations. These data alone therefore do not determine the absolute Stokes vector, handedness of each spot, field versus time, or full beam. The source authors' interpretation of counter-rotation also uses their beam preparation and complementary measurements. [Original interference measurement](https://www.nature.com/articles/s41467-019-10014-5)
+
+Each published box spans only about 2.4 fringe periods. We varied the baseline polynomial degree (1, 2, 3), symmetric trimming of the box (0, 0.5 or 1 detector pixel at either boundary), the sampling origin (−0.25, 0, +0.25 pixel) and the red-guide carrier spacing (−1%, nominal, +1%). All 81 fits lie within 23.9° of 180°. The median is 174.0°. Fitting all rendered columns without detector-grid decimation gives 168.0°. These ranges quantify analysis choices applied to one published plot. Shot counts, shot-to-shot scatter, the residual spatial variation of the reference phase and the covariance of the digitized curves are unavailable here. A statistical confidence interval on the physical phase cannot be obtained from the spread of these fits.
+
+## Reproduction
+
+Run `python verify_polarimetry_data.py` using Python and NumPy from this directory. The default replays the archived trace positions. To regenerate them from the publisher image, download the PNG linked above and run `python verify_polarimetry_data.py --figure FIGURE.png` with Pillow also installed. The checker verifies the exact original file's SHA-256 fingerprint. The published image is by F. Kong et al. (2019), licensed under CC BY 4.0. The numeric trace coordinates and derived fits are adaptations made for this calculation. [Image licence](https://creativecommons.org/licenses/by/4.0/) · [Figure-derived data and output](polarimetry_data_output.txt)

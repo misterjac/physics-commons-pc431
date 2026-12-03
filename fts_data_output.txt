@@ -1,0 +1,12 @@
+GRO.data YA0MNQ v1.0; original MD5 checks passed.
+Effective 11-delay acquisition rows: [49, 55, 62, 68, 75, 82, 88, 95, 102, 108, 115]
+Frame mean delays, fs: 128 -2.8489260; 366 2.6852851
+two observed frames: rank 2/11; min gain 0.000000; max gain 2.502939; condition inf; max off-diagonal overlap 0.999836
+published 11 delays: rank 11/11; min gain 0.828002; max gain 1.110328; condition 1.340972; max off-diagonal overlap 0.108182
+500 delays: rank 11/11; min gain 0.941546; max gain 1.017318; condition 1.080476; max off-diagonal overlap 0.031333
+11 delays, individual harmonic fits: rank 11/11; min gain 0.822984; max gain 1.122212; condition 1.363588; max off-diagonal overlap 0.109297
+Centred spatial Fourier bin (dy,dx)=(64,512), normalized by the pixel count:
+  frame 128 +0.031712624+0.102583071i; frame 366 +0.003833648-0.039503044i
+  366 minus 128 -0.027878977-0.142086115i; magnitude 0.144795377
+  17x17 patch RMS 0.1461140; equal-radius perpendicular comparison 0.0027518; amplitude ratio 53.0967
+Direct detector-space sums and conjugate Fourier bin verified.

@@ -1,0 +1,6 @@
+Geneaux Fig. 3B, sidebands 10,12,14,16,18,20,22; group delays (as): 1102 1132 1269 1370 1445 1528 1535
+SB20 minus SB12: 395.9 as; per two-order step: 99.0 as
+SB22 minus SB10: 432.7 as
+Azzolin Table 1 bandwidth residual (eV) minimum -0.050, maximum 0.020, mean -0.017, mean absolute 0.023
+Fitted duration range 9.3 to 17.4 fs; median 11.9 fs
+Fringe selection 46.1%; high-quality delay fits 20.3% of initial or 44.0% of fringe-selected shots

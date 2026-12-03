@@ -1,0 +1,15 @@
+One outgoing wave: tangential TM gain, longitudinal recovery, normalized magnetic noise gain
+  theta=  0.0: 1.00000000  -0.00000000  0.00000000
+  theta= 60.0: 0.50000000  -0.86602540  0.86602540
+  theta= 85.0: 0.08715574  -0.99619470  0.99619470
+  theta= 89.9: 0.00174533  -0.99999848  0.99999848
+  Magnetic recovery passed for both signs of kz, grazing and evanescence.
+Colocated projections 53 degrees: minimum gain 0.63101900
+One-way, folded oblique views: normalized data/target in plane L2 packet limit
+  epsilon=0.0300: 0.0796579
+  epsilon=0.0100: 0.0264964
+  epsilon=0.0030: 0.0079470
+  epsilon=0.0010: 0.0026489
+Two-plane azimuthal null: tangential max 9.44e-17, normal max 0.464476
+Nonseparable three-position four-frequency pulse: max complex error 4.97e-16
+100-as temporal first zero requires h/(100 as) = 41.35668 eV bandwidth
